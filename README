@@ -1,0 +1,5 @@
+Here a simple program to show how developers can use the FS_IOC_SET_ENCRYPTION_POLICY and FS_IOC_GET_ENCRYPTION_POLICY commands to manage encryption key with policy v1 in fscrypt.
+
+This code is presented in the book "Secure Boot Encryption with Linux: Implementation for Embedded Developers" written by Rodolfo Giometti and published by Apress Media LLC (ISBN-13 pbk: 979-8-8688-2817-1 -- ISBN-13 electronic: 979-8-8688-2818-8).
+
+Enjoy! :-)
